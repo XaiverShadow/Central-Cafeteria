@@ -1,8 +1,7 @@
 """
 BU-CSC 411 - Lab 1: The Central Cafeteria at peak
 Matric No: 23/1581   CS Group A
-AI declaration: I used an AI assistant minimally to help draft and explain this work.
-                I have read, run and understood the code, and I can explain it.
+
 
 ARENA RESULTS (paste YOUR Arena figures here after you run the model, 10 replications, 60 min):
     Experiment 1 Base : UMIS  Lq=____ Wq=____ util=____ | Serve Lq=____ Wq=____ util=____ | arrivals=____
